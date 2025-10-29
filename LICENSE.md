@@ -61,3 +61,7 @@ This license may be combined with permissive open-source licenses (e.g., MIT, BS
 
 ## 7. Notice
 If you distribute this software, include the following notice:
+
+Licensed under the Islamic Open Source License (IOSL v1.0)
+In the Name of Allah, the Most Merciful, the Most Compassionate.
+Use of this software must not violate Islamic ethical principles.
